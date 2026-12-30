@@ -4,14 +4,14 @@ help:
 # Install all supported Python versions and dependencies in separate virtualenvs
 install-all:
     #!/usr/bin/env bash
-    for version in 3.10 3.11 3.12 3.13 3.14; do \
+    for version in 3.11 3.12 3.13 3.14 3.15; do \
         run-python-version $version poetry install
     done
 
 # Run tests with all supported Python versions
 test-all:
     #!/usr/bin/env bash
-    for version in 3.10 3.11 3.12 3.13 3.14; do
+    for version in 3.11 3.12 3.13 3.14 3.15; do
         run-python-version $version python$version -m pytest
     done
 
